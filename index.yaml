@@ -1468,6 +1468,21 @@ entries:
     version: 1.0.0
   universal-helm:
   - apiVersion: v2
+    created: "2025-08-27T12:40:01.481188221Z"
+    description: A Helm chart for Kubernetes
+    digest: 1c1d7f47a251b9272808035f06e5ac8dc4f86786f4c6cc1148377326170a9c1f
+    keywords:
+    - blockchain
+    - web3
+    maintainers:
+    - email: vlad.sh@startale.com
+    - email: marijan.cavar@startale.com
+    name: universal-helm
+    type: application
+    urls:
+    - https://github.com/AstarNetwork/helm-charts/releases/download/universal-helm-0.8.1/universal-helm-0.8.1.tgz
+    version: 0.8.1
+  - apiVersion: v2
     created: "2025-02-10T02:06:23.0840509Z"
     description: A Helm chart for Kubernetes
     digest: bb01aa5bbf6567ffd45d90b9ca7b9c91d5858dca5a519a2656e7cd05ce55f41f
@@ -1539,4 +1554,4 @@ entries:
     urls:
     - https://github.com/AstarNetwork/helm-charts/releases/download/universal-helm-0.6.11/universal-helm-0.6.11.tgz
     version: 0.6.11
-generated: "2025-08-21T02:55:00.750741411Z"
+generated: "2025-08-27T12:40:01.481451516Z"
