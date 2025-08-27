@@ -11,7 +11,9 @@ metadata:
       {{- toYaml . | nindent 4 }}
     {{- end }}
 spec:
-  replicas: {{ default 1 $dpl.replicas }}
+  {{- with $dpl.replicas}}
+   replicas: {{.}}
+  {{- end}}
   selector:
     matchLabels:
       deploymentname: {{ $dpl.name }}
